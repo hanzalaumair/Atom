@@ -3,4 +3,6 @@ project(Atom C)
 
 set(CMAKE_C_STANDARD 11)
 
-add_executable(Atom main.c)
+add_executable(Atom src/main.c
+        src/sourc.c
+        src/source.h)
